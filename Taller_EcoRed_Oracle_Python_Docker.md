@@ -1,4 +1,4 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker Samuel Esteban Marroquin Florez
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
@@ -158,9 +158,7 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 >
 > [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/4d4c8fd35ecb4fa19491d29dca44240f)
 
-## Fase 2. Clonar el código fuente 
-<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/27365e1e-df43-4bac-a586-e6ae2d3eaa08" />
-
+## Fase 2. Clonar el código fuente
 
 ### Paso 2.1. Clonar el repositorio
 
@@ -171,11 +169,8 @@ git clone https://github.com/adanbeltran/ecored-oracle.git
 cd ecored-oracle
 code .
 ```
-<img width="589" height="312" alt="image" src="https://github.com/user-attachments/assets/5b4cf525-24aa-4aa1-aaff-08edbb4ff01b" />
-
 
 ### Paso 2.2. Identificar los archivos
-<img width="1919" height="733" alt="image" src="https://github.com/user-attachments/assets/7144df96-e004-4197-8e2e-d9deef93fd27" />
 
 ```text
 ecored-oracle/
