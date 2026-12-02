@@ -170,7 +170,8 @@ En PowerShell (terminal de VS Code), una vez publicado por el docente:
 git clone https://github.com/adanbeltran/ecored-oracle.git
 cd ecored-oracle
 code .
-```<img width="589" height="312" alt="image" src="https://github.com/user-attachments/assets/5b4cf525-24aa-4aa1-aaff-08edbb4ff01b" />
+```
+<img width="589" height="312" alt="image" src="https://github.com/user-attachments/assets/5b4cf525-24aa-4aa1-aaff-08edbb4ff01b" />
 
 
 ### Paso 2.2. Identificar los archivos
