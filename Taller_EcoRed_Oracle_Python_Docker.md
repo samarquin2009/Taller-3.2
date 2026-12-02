@@ -158,7 +158,9 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 >
 > [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/4d4c8fd35ecb4fa19491d29dca44240f)
 
-## Fase 2. Clonar el código fuente
+## Fase 2. Clonar el código fuente 
+<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/27365e1e-df43-4bac-a586-e6ae2d3eaa08" />
+
 
 ### Paso 2.1. Clonar el repositorio
 
